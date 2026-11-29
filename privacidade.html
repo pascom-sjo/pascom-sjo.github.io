@@ -16,7 +16,7 @@
 
 <main><div class="texto">
   <h1>Política de privacidade</h1>
-  <p class="sutil">Última atualização: 18 de novembro de 2026</p>
+  <p class="sutil">Última atualização: 29 de novembro de 2026</p>
 
   <p>O <b>MiguelAngelus</b> é um aplicativo gratuito para Windows, mantido pela PASCOM da Paróquia São José Operário
     (Rio de Janeiro), usado para projetar a Missa no telão. Esta política explica quais dados o aplicativo usa e o que
@@ -98,6 +98,14 @@
     <li>(Em teste, só se a paróquia ligar) <b>Agenda da secretaria</b>: com a conta do Google da própria secretaria, o programa usa a
       <b>API do Google Agenda</b> para listar as agendas dessa conta e ler, criar, mudar e apagar os compromissos da agenda escolhida.
       Esses dados não são enviados a nós nem a terceiros, nem usados para publicidade ou para treinar inteligência artificial.</li>
+    <li>(Só se a paróquia ligar) <b>Portal das pastorais</b>: com a conta do Google da própria paróquia, a Secretaria usa a
+      <b>API do Apps Script</b> (<code>script.projects</code> e <code>script.deployments</code>) só para criar, atualizar e publicar o
+      projeto do portal nessa conta. O portal roda na conta da paróquia e guarda os dados no Drive dela (<code>drive.file</code>):
+      o calendário pastoral, as escalas, os relatórios, as entregas e o cadastro dos coordenadores e membros (nome, e-mail, pastoral e
+      a senha guardada só como código, sem a senha em si). Quem vê o portal sem entrar vê só os eventos aprovados. Das marcações vão
+      só o dia, a hora e o espaço, como "Ocupado", sem nomes nem o tipo, e só para quem entra como coordenador. Esses dados não são
+      enviados a nós nem a terceiros, nem usados para publicidade ou para treinar inteligência artificial; a secretaria pode tirar
+      uma pessoa do portal a qualquer momento.</li>
     <li>Para tirar os dados de uma pessoa, a secretaria apaga a marcação ou a intenção; o programa leva a remoção aos outros
       computadores ligados à mesma nuvem.</li>
   </ul>
